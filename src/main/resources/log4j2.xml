@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+    <Configuration status="TRACE">
+        <Appenders>
+            <Console name="Console" target="SYSTEM_OUT">
+                <PatternLayout>
+                    <Pattern>
+                        %d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n
+                    </Pattern>
+                </PatternLayout>
+            </Console>
+        </Appenders>
+
+        <Loggers>
+            <Root level="debug">
+                <AppenderRef ref="Console"/>
+            </Root>
+
+            <Logger name="com.gym.app" level="DEBUG" additivity="false">
+                <AppenderRef ref="Console"/>
+            </Logger>
+
+            <Logger name="org.springframework" level="INFO" additivity="false">
+                <AppenderRef ref="Console"/>
+            </Logger>
+
+        </Loggers>
+    </Configuration>
